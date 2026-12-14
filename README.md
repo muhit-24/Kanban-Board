@@ -1,5 +1,7 @@
 # Kengo
 
+Live-(https://kengop.netlify.app/)
+
 ### A calm, focused way to plan your day.
 
 Kengo is a lightweight personal daily Kanban planner designed to make organizing your day feel simple and intentional. Add your tasks, set priorities, move work across the board, and keep an eye on your progress — all from a clean, distraction-free workspace.
